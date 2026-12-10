@@ -32,8 +32,13 @@ class Report:
 
 
 # ---------------------------------------------------------------- detection
+def _is_text(s: pd.Series) -> bool:
+    """True for text columns in both pandas 2 (object) and pandas 3 (str dtype)."""
+    return s.dtype == object or pd.api.types.is_string_dtype(s)
+
+
 def _null_mask(s: pd.Series) -> pd.Series:
-    if s.dtype == object:
+    if _is_text(s):
         return s.isna() | s.astype(str).str.strip().str.lower().isin(NULL_TOKENS)
     return s.isna()
 
@@ -44,13 +49,13 @@ def _looks_numeric(s: pd.Series) -> float:
     v = v[~v.str.lower().isin(NULL_TOKENS)]
     if v.empty:
         return 0.0
-    return v.str.match(CURRENCY_RE).mean()
+    return v.str.match(CURRENCY_RE.pattern).mean()
 
 
 def _looks_date(s: pd.Series) -> float:
     v = s.dropna().astype(str).str.strip()
     v = v[~v.str.lower().isin(NULL_TOKENS)]
-    if v.empty or v.str.match(CURRENCY_RE).mean() > 0.5:
+    if v.empty or v.str.match(CURRENCY_RE.pattern).mean() > 0.5:
         return 0.0
     parsed = pd.to_datetime(v, errors="coerce", dayfirst=True, format="mixed")
     return parsed.notna().mean()
@@ -88,7 +93,7 @@ def profile(df: pd.DataFrame) -> Report:
                                     "Fill (median / mode) or drop rows"))
             bad_cells += nulls
 
-        if s.dtype == object:
+        if _is_text(s):
             num_share = _looks_numeric(s)
             if num_share >= 0.8:
                 rep.issues.append(Issue(c, "Numbers stored as text", int(s.notna().sum()),
@@ -146,9 +151,17 @@ def clean(df: pd.DataFrame, fill_missing: bool = True,
     log: list[str] = []
     code: list[str] = ["import pandas as pd", "df = pd.read_csv('your_file.csv')"]
 
+    # 0. exact duplicates, removed before anything else changes the rows
+    if drop_dups:
+        n = int(out.duplicated().sum())
+        if n:
+            out = out.drop_duplicates().reset_index(drop=True)
+            log.append(f"Dropped {n} exact duplicate rows")
+            code.append("df = df.drop_duplicates()")
+
     # 1. normalise hidden nulls
     for c in out.columns:
-        if out[c].dtype == object:
+        if _is_text(out[c]):
             m = _null_mask(out[c]) & out[c].notna()
             if m.any():
                 out.loc[m, c] = np.nan
@@ -158,7 +171,7 @@ def clean(df: pd.DataFrame, fill_missing: bool = True,
     # 2. trim + standardise labels, convert types
     for c in out.columns:
         s = out[c]
-        if s.dtype != object:
+        if not _is_text(s):
             continue
         if _looks_numeric(s) >= 0.8:
             pct = s.astype(str).str.contains("%", na=False).any()
@@ -182,7 +195,10 @@ def clean(df: pd.DataFrame, fill_missing: bool = True,
                 best = max(g, key=lambda x: counts.get(x, 0))
                 best = best.strip().title() if best.islower() or best.isupper() else best.strip()
                 mapping.update({v: best for v in g})
-            trimmed = trimmed.replace(mapping)
+            canon = {re.sub(r"\s+", " ", k.strip().lower()): v for k, v in mapping.items()}
+            trimmed = trimmed.map(
+                lambda x: canon.get(re.sub(r"\s+", " ", str(x).strip().lower()), x)
+                if pd.notna(x) else x)
             log.append(f"{c}: merged {len(mapping)} spellings into {len(set(mapping.values()))} labels")
             code.append(f"df['{c}'] = df['{c}'].str.strip().replace({mapping!r})")
         elif (trimmed != s).any():
@@ -195,7 +211,7 @@ def clean(df: pd.DataFrame, fill_missing: bool = True,
         n = int(out.duplicated().sum())
         if n:
             out = out.drop_duplicates().reset_index(drop=True)
-            log.append(f"Dropped {n} duplicate rows")
+            log.append(f"Dropped {n} rows that became duplicates after cleaning")
             code.append("df = df.drop_duplicates()")
 
     # 4. outliers

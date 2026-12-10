@@ -1,5 +1,7 @@
 # 🩺 DataDoctor — upload a messy spreadsheet, get it back clean
 
+**[▶ Try it live](https://datadoctor-app.streamlit.app/)** — no install, click *Try the sample file*.
+
 Every analyst spends the first hours of a task cleaning someone's export: `₹1,299` stored as
 text, three date formats in one column, `NA` and `-` pretending to be values, "Delhi",
 "delhi" and "DELHI" counted as three cities, rows exported twice.
@@ -21,7 +23,7 @@ pandas code so the cleaning is reproducible, not a black box.
 ## Result on the bundled sample (a messy 625-row sales export)
 
 - Quality score **77 → 100**
-- **25** duplicate rows dropped; **77** hidden blanks (`NA`, `-`, `null`) found and handled
+- **25** duplicate rows dropped; **75** hidden blanks (`NA`, `-`, `null`) found and handled
 - **18** city spellings (`delhi`, `DELHI`, `Delhi`…) merged into **6** cities
 - 4 text columns (`₹1,299`, `3`) converted to real numbers; 3 date formats unified
 - **18** extreme revenue values flagged for review (3 are planted entry errors of ₹9,99,999)
