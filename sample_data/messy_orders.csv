@@ -1,0 +1,626 @@
+order_id,order_date,city,category,quantity,unit_price,revenue,customer_rating
+ORD10585,04 Oct 2026,Bengaluru,Beauty,2,"₹4,999","₹9,998",5
+ORD10369,2026/10/18,Jaipur,Home,4,₹199,₹796,5
+ORD10438,2026/10/08,Bengaluru,Electronics,1,₹199,₹199,5
+ORD10465,2026/10/13,Pune,Beauty,2,"₹1,299","₹2,598",2
+ORD10560,11-10-2026,Bengaluru,Electronics,4,₹899,"₹3,596",5
+ORD10447,2026/09/15,pune,Electronics,3,"₹1,299","₹3,897",-
+ORD10134,08 Oct 2026,Delhi,Grocery,5,"₹4,999","₹24,995",4
+ORD10536,10-10-2026,Pune,Home,1,₹199,₹199,3
+ORD10551,24-09-2026,Hyderabad,Beauty,2,₹499,₹998,5
+ORD10356,2026/10/16,Pune,Grocery,4,"₹4,999","₹19,996",5
+ORD10067,24-07-2026,Jaipur,Fashion,2,₹899,"₹1,798",5
+ORD10068,2026/10/25,Mumbai,Electronics,4,₹199,₹796,4
+ORD10172,09 Sep 2026,Delhi,Fashion,2,₹899,"₹1,798",5
+ORD10394,24-08-2026,Pune,Electronics,5,"₹2,499","₹12,495",5
+ORD10371,2026/07/06,Mumbai,Fashion,1,₹899,₹899,5
+ORD10322,05-08-2026,Jaipur,  Fashion ,3,"₹2,499","₹7,497",4
+ORD10030,08-09-2026,Bengaluru,Beauty,1,"₹1,299","₹1,299",3
+ORD10244,28-08-2026,Mumbai,Beauty,4,"₹2,499","₹9,996",4
+ORD10558,03 Sep 2026,Hyderabad,Home,2,₹899,"₹1,798",1
+ORD10370,05-08-2026,Jaipur,Electronics,2,"₹4,999","₹9,998",4
+ORD10292,12 Jul 2026,Jaipur,Beauty,5,₹899,"₹4,495",4
+ORD10344,19 Aug 2026,Jaipur,Fashion,2,"₹1,299","₹2,598",NA
+ORD10321,2026/07/26,MUMBAI,Home,2,"₹2,499","₹4,998",4
+ORD10001,2026/09/14,Delhi,Grocery,5,₹349,"₹1,745",4
+ORD10281,2026/09/28,Bengaluru,Home,2,₹349,₹698,4
+ORD10579,2026/10/16,Pune,Beauty,1,"₹4,999","₹4,999",5
+ORD10463,25-09-2026,Delhi,Beauty,2,₹499,₹998,-
+ORD10335,18 Sep 2026,Hyderabad,Electronics,3,₹349,"₹1,047",4
+ORD10430,2026/08/06,Mumbai,Home,2,₹199,₹398,4
+ORD10311,2026/10/25,jaipur,Home,2,₹499,₹998,2
+ORD10055,19 Oct 2026,null,Grocery,1,₹899,₹899,4
+ORD10080,03-09-2026,Delhi,  Beauty ,5,₹199,₹995,3
+ORD10388,14 Jul 2026,Mumbai,Beauty,5,"₹4,999","₹24,995",5
+ORD10249,26-09-2026,HYDERABAD,Grocery,2,"₹4,999","₹9,998",1
+ORD10540,2026/08/28,Bengaluru,Beauty,5,"₹2,499","₹12,495",2
+ORD10182,25-10-2026,Hyderabad,Fashion,3,₹199,₹597,5
+ORD10309,2026/09/14,Delhi,Fashion,-,"₹4,999","₹4,999",4
+ORD10123,2026/09/15,Bengaluru,Home,2,"₹1,299","₹2,598",4
+ORD10171,2026/09/15,Jaipur,Electronics,2,₹899,"₹1,798",5
+ORD10141,19-09-2026,Hyderabad,Fashion,3,₹349,"₹1,047",
+ORD10198,17 Oct 2026,Bengaluru,Electronics,4,₹899,"₹9,99,999",2
+ORD10531,10 Jul 2026,Bengaluru,Beauty,1,"₹2,499","₹2,499",5
+ORD10543,23-07-2026,Pune,Beauty,1,"₹2,499","₹2,499",4
+ORD10157,2026/09/07,Bengaluru,Beauty,5,₹499,"₹2,495",5
+ORD10484,2026/10/14,mumbai,Electronics,5,₹199,₹995,5
+ORD10378,23-09-2026,Bengaluru,Fashion,5,₹899,"₹4,495",
+ORD10128,06 Sep 2026,Pune,Beauty,4,"₹2,499","₹9,996",5
+ORD10507,30-07-2026,DELHI,Beauty,2,"₹4,999","₹9,998",
+ORD10176,26 Oct 2026,Mumbai,Home,5,"₹2,499","₹12,495",5
+ORD10246,23 Oct 2026,Delhi,Home,4,"₹4,999","₹19,996",3
+ORD10226,19-08-2026,Mumbai,Electronics,5,₹349,"₹1,745",2
+ORD10084,2026/07/23,Hyderabad,Grocery,5,"₹4,999","₹24,995",-
+ORD10161,24-07-2026,Mumbai,Beauty,1,₹499,₹499,NA
+ORD10416,17-10-2026,Jaipur,Home,2,₹499,₹998,4
+ORD10345,15 Sep 2026,Delhi,Electronics,2,₹899,"₹1,798",3
+ORD10032,31-08-2026,Hyderabad,Beauty,5,₹349,"₹1,745",4
+ORD10129,2026/08/22,Jaipur,Grocery,3,₹199,₹597,3
+ORD10018,2026/07/15,Jaipur,Beauty,1,₹199,₹199,5
+ORD10439,2026/10/01,Bengaluru,Home,3,₹899,"₹2,697",4
+ORD10221,30 Sep 2026,NA,Home,5,"₹4,999","₹24,995",4
+ORD10387,2026/09/09,Pune,  Beauty ,4,"₹4,999","₹19,996",5
+ORD10565,08-07-2026,mumbai,Fashion,1,₹499,₹499,4
+ORD10222,03 Oct 2026,Delhi,Home,3,"₹2,499","₹7,497",-
+ORD10354,22-09-2026,Mumbai,Grocery,2,"₹2,499","₹4,998",4
+ORD10016,2026/07/16,Mumbai,Electronics,3,₹499,"₹1,497",NA
+ORD10312,05-08-2026,Mumbai,Home,5,"₹2,499","₹12,495",5
+ORD10481,15 Aug 2026,Mumbai,Grocery,1,₹899,₹899,1
+ORD10497,2026/10/08,Jaipur,Electronics,4,₹199,₹796,4
+ORD10120,22 Aug 2026,Bengaluru,Electronics,5,₹499,"₹2,495",null
+ORD10250,2026/07/28,Mumbai,Beauty,4,"₹4,999","₹19,996",5
+ORD10422,10 Oct 2026,Bengaluru,Grocery,4,"₹2,499","₹9,996",null
+ORD10273,2026/10/26,Hyderabad,Grocery,3,₹199,₹597,4
+ORD10276,23-10-2026,Jaipur,Fashion,3,₹499,"₹1,497",NA
+ORD10013,2026/07/01,Mumbai,Grocery,2,₹199,₹398,3
+ORD10199,2026/07/15,Jaipur,Beauty,2,₹349,₹698,2
+ORD10116,08 Sep 2026,Pune,Grocery,4,₹499,"₹1,996",5
+ORD10569,29-09-2026,Mumbai,Beauty,1,"₹4,999","₹4,999",5
+ORD10040,25 Aug 2026,Bengaluru,Beauty,4,"₹4,999","₹19,996",5
+ORD10389,20 Jul 2026,Bengaluru,Home,1,₹499,₹499,5
+ORD10065,02 Jul 2026,Delhi,Grocery,1,"₹4,999","₹4,999",4
+ORD10072,25 Sep 2026,Pune,Fashion,5,₹499,"₹2,495",5
+ORD10183,14 Oct 2026,Bengaluru,Grocery,1,₹199,₹199,3
+ORD10514,11-08-2026,Hyderabad,Home,1,"₹4,999","₹4,999",5
+ORD10469,20 Jul 2026,Hyderabad,Fashion,1,"₹4,999","₹4,999",5
+ORD10109,08-08-2026,NA,Fashion,3,"₹1,299","₹3,897",4
+ORD10165,2026/09/05,Bengaluru,Grocery,2,"₹4,999","₹9,998",3
+ORD10236,2026/10/10,null,Fashion,3,₹199,₹597,3
+ORD10077,2026/10/08,Pune,Fashion,3,₹199,₹597,4
+ORD10284,08-10-2026,Delhi,Home,4,"₹4,999","₹19,996",1
+ORD10488,2026/09/10,bengaluru,Beauty,4,"₹2,499","₹9,996",4
+ORD10251,28 Jul 2026,Jaipur,Electronics,1,₹349,₹349,4
+ORD10407,2026/07/23,Pune,Beauty,3,"₹2,499","₹7,497",4
+ORD10343,2026/09/14,Pune,Home,5,"₹4,999","₹24,995",3
+ORD10294,30 Jul 2026,,Beauty,2,"₹2,499","₹4,998",2
+ORD10003,16-10-2026,Pune,Grocery,4,"₹1,299","₹5,196",3
+ORD10535,2026/08/02,Delhi,Home,3,"₹2,499","₹7,497",4
+ORD10594,2026/10/04,Jaipur,Beauty,1,₹199,₹199,
+ORD10330,18 Oct 2026,PUNE,Fashion,5,"₹2,499","₹12,495",4
+ORD10178,26 Jul 2026,Jaipur,Home,4,₹899,"₹3,596",4
+ORD10347,2026/07/23,Mumbai,Beauty,4,₹899,"₹3,596",4
+ORD10425,14-07-2026,Pune,Grocery,5,₹499,"₹2,495",4
+ORD10089,15-09-2026,Hyderabad,Fashion,2,₹199,₹398,4
+ORD10062,15 Aug 2026,Pune,Home,1,"₹2,499","₹2,499",4
+ORD10265,2026/08/10,Mumbai,Grocery,5,"₹1,299","₹6,495",4
+ORD10480,16 Oct 2026,bengaluru,Grocery,,₹499,"₹1,996",NA
+ORD10582,2026/10/15,Jaipur,Grocery,4,"₹4,999","₹19,996",3
+ORD10108,10 Sep 2026,Jaipur,Grocery,5,₹899,"₹4,495",5
+ORD10152,27 Aug 2026,Hyderabad,Grocery,2,"₹2,499","₹4,998",5
+ORD10375,2026/07/03,Delhi,Home,1,₹899,₹899,2
+ORD10130,2026/08/12,Bengaluru,Grocery,3,"₹2,499","₹7,497",5
+ORD10158,2026/08/03,Jaipur,Grocery,5,"₹2,499","₹12,495",5
+ORD10377,31 Jul 2026,Pune,Fashion,1,₹349,₹349,4
+ORD10453,18-09-2026,Mumbai,Home,2,"₹4,999","₹9,998",5
+ORD10231,29 Sep 2026,Hyderabad,Electronics,NA,₹349,₹698,2
+ORD10457,07-10-2026,Delhi,Home,2,"₹2,499","₹4,998",4
+ORD10501,2026/08/14,Bengaluru,Beauty,5,₹499,"₹2,495",2
+ORD10529,16-07-2026,Jaipur,Electronics,2,₹199,₹398,4
+ORD10591,2026/10/28,Pune,Beauty,4,₹899,"₹3,596",null
+ORD10307,25 Sep 2026,hyderabad,Beauty,1,₹499,₹499,5
+ORD10240,25-10-2026,Delhi,  Home ,1,"₹4,999","₹4,999",1
+ORD10295,21 Aug 2026,-,Grocery,1,"₹2,499","₹2,499",4
+ORD10317,25 Jul 2026,Bengaluru,  Fashion ,1,₹899,₹899,4
+ORD10329,11 Sep 2026,Bengaluru,Electronics,2,₹499,₹998,5
+ORD10212,2026/07/07,Pune,  Fashion ,3,"₹4,999","₹14,997",4
+ORD10314,13-09-2026,Mumbai,Grocery,5,"₹2,499","₹12,495",5
+ORD10355,2026/10/06,Jaipur,Home,4,"₹1,299","₹5,196",5
+ORD10525,2026/07/16,Delhi,Electronics,4,"₹4,999","₹19,996",
+ORD10142,2026/07/02,Bengaluru,Fashion,3,₹899,"₹2,697",5
+ORD10060,2026/08/01,MUMBAI,Beauty,3,"₹4,999","₹14,997",1
+ORD10441,2026/10/14,Bengaluru,Home,1,"₹2,499","₹2,499",
+ORD10520,20 Jul 2026,Bengaluru,Home,5,"₹1,299","₹6,495",2
+ORD10444,09 Sep 2026,Bengaluru,Electronics,5,₹499,"₹2,495",5
+ORD10440,2026/09/29,Pune,Beauty,4,₹199,₹796,4
+ORD10492,10-10-2026,Bengaluru,Home,4,₹499,"₹1,996",-
+ORD10131,2026/07/29,DELHI,Beauty,2,₹899,"₹1,798",3
+ORD10058,22-08-2026,Pune,Fashion,2,"₹4,999","₹9,998",5
+ORD10297,2026/09/01,Delhi,Home,5,"₹2,499","₹12,495",5
+ORD10409,07 Sep 2026,Jaipur,Home,4,₹499,"₹1,996",1
+ORD10227,2026/10/21,Hyderabad,Grocery,4,₹349,"₹1,396",3
+ORD10458,21 Sep 2026,Delhi,  Beauty ,3,"₹4,999","₹14,997",2
+ORD10476,20 Jul 2026,Bengaluru,  Home ,2,"₹4,999","₹9,998",2
+ORD10053,25-08-2026,Jaipur,Home,5,"₹1,299","₹6,495",4
+ORD10136,18-08-2026,Bengaluru,Electronics,4,"₹4,999","₹19,996",5
+ORD10209,13-10-2026,Pune,Home,3,₹349,"₹1,047",2
+ORD10146,12 Jul 2026,Hyderabad,Grocery,-,"₹4,999","₹24,995",3
+ORD10327,2026/07/14,Jaipur,Fashion,1,"₹2,499","₹2,499",5
+ORD10203,17 Sep 2026,Pune,Fashion,4,"₹4,999","₹19,996",5
+ORD10288,2026/08/14,Hyderabad,Beauty,3,₹899,"₹2,697",5
+ORD10239,06-10-2026,Bengaluru,Grocery,3,₹349,"₹1,047",5
+ORD10395,07-08-2026,pune,Grocery,3,₹499,"₹1,497",3
+ORD10066,12 Jul 2026,Delhi,Fashion,1,₹899,₹899,5
+ORD10402,22-08-2026,-,Grocery,4,"₹2,499","₹9,996",3
+ORD10437,16-07-2026,Delhi,Electronics,2,"₹4,999","₹9,998",
+ORD10592,15-09-2026,Hyderabad,Grocery,3,₹899,"₹2,697",-
+ORD10521,2026/07/10,Delhi,Home,3,"₹2,499","₹7,497",4
+ORD10117,26-10-2026,Pune,Home,2,₹899,"₹1,798",5
+ORD10028,27 Aug 2026,Hyderabad,  Fashion ,2,"₹1,299","₹2,598",3
+ORD10489,13 Jul 2026,Mumbai,Fashion,2,₹199,₹398,2
+ORD10248,11 Jul 2026,Pune,Grocery,2,"₹1,299","₹2,598",5
+ORD10275,2026/08/31,Pune,Beauty,4,₹499,"₹1,996",2
+ORD10268,11-07-2026,Mumbai,Beauty,4,"₹2,499","₹9,996",4
+ORD10103,10-09-2026,Delhi,Fashion,2,₹349,₹698,4
+ORD10020,2026/10/06,Bengaluru,Electronics,3,₹499,"₹1,497",5
+ORD10137,25 Oct 2026,Bengaluru,Fashion,2,₹499,₹998,3
+ORD10110,28-07-2026,Pune,Beauty,1,"₹4,999","₹4,999",4
+ORD10429,04 Oct 2026,Pune,Fashion,2,"₹2,499","₹4,998",4
+ORD10180,24 Sep 2026,Mumbai,Fashion,5,₹499,"₹2,495",4
+ORD10155,2026/10/17,Bengaluru,  Fashion ,3,"₹2,499","₹7,497",NA
+ORD10112,2026/08/15,Hyderabad,Beauty,3,₹499,"₹1,497",4
+ORD10539,2026/10/08,Bengaluru,Grocery,2,₹899,"₹1,798",4
+ORD10414,2026/08/26,Hyderabad,Grocery,3,₹349,"₹1,047",3
+ORD10205,21-08-2026,Mumbai,Electronics,3,"₹1,299","₹3,897",4
+ORD10342,29 Jul 2026,Bengaluru,Grocery,3,₹499,"₹1,497",4
+ORD10338,16 Jul 2026,Mumbai,Grocery,5,₹899,"₹4,495",4
+ORD10007,28 Jul 2026,NA,Electronics,1,"₹2,499","₹2,499",3
+ORD10568,22-10-2026,Bengaluru,Electronics,3,"₹1,299","₹3,897",5
+ORD10193,04 Jul 2026,NA,Grocery,5,"₹2,499","₹12,495",5
+ORD10225,19 Jul 2026,Delhi,Home,3,₹199,₹597,4
+ORD10546,22-07-2026,Bengaluru,Electronics,2,₹899,"₹1,798",5
+ORD10167,22-07-2026,Mumbai,Home,4,₹199,₹796,2
+ORD10159,18 Jul 2026,Mumbai,Beauty,5,"₹2,499","₹12,495",4
+ORD10382,2026/10/25,Delhi,Beauty,5,"₹4,999","₹24,995",3
+ORD10340,29 Sep 2026,Bengaluru,Home,2,"₹4,999","₹9,998",4
+ORD10000,22-10-2026,Pune,Fashion,4,"₹4,999","₹19,996",4
+ORD10024,25 Sep 2026,Bengaluru,Electronics,2,"₹4,999","₹9,998",5
+ORD10038,10-08-2026,Jaipur,Beauty,1,"₹4,999","₹4,999",3
+ORD10300,28-09-2026,Pune,Home,3,₹899,"₹2,697",5
+ORD10435,04 Oct 2026,Mumbai,Fashion,3,"₹1,299","₹3,897",5
+ORD10150,10 Oct 2026,bengaluru,Fashion,5,"₹1,299","₹6,495",4
+ORD10041,26 Jul 2026,-,Electronics,2,₹499,₹998,5
+ORD10557,02 Oct 2026,Jaipur,Electronics,NA,₹899,"₹1,798",5
+ORD10094,30-07-2026,pune,Grocery,1,"₹1,299","₹1,299",3
+ORD10452,24-08-2026,Bengaluru,Grocery,3,₹199,₹597,4
+ORD10432,18-09-2026,Hyderabad,Electronics,1,"₹1,299","₹1,299",3
+ORD10023,2026/08/03,Delhi,Beauty,4,"₹2,499","₹9,996",5
+ORD10012,18-10-2026,Mumbai,Beauty,2,₹349,₹698,4
+ORD10586,24 Aug 2026,Delhi,Home,3,₹349,"₹1,047",null
+ORD10419,07-07-2026,Pune,Fashion,5,₹899,"₹4,495",5
+ORD10160,06 Sep 2026,Mumbai,Home,1,"₹1,299","₹1,299",4
+ORD10431,2026/08/07,HYDERABAD,Fashion,4,"₹2,499","₹9,996",3
+ORD10200,19 Aug 2026,Pune,Grocery,4,"₹1,299","₹5,196",3
+ORD10173,07 Sep 2026,Bengaluru,Beauty,5,₹499,"₹2,495",4
+ORD10100,21 Sep 2026,Mumbai,  Grocery ,3,"₹4,999","₹14,997",3
+ORD10598,2026/09/11,Hyderabad,Electronics,1,₹199,₹199,4
+ORD10304,20-09-2026,Delhi,Fashion,2,₹199,₹398,4
+ORD10571,23 Jul 2026,Mumbai,Home,2,"₹2,499","₹4,998",5
+ORD10015,2026/10/07,Delhi,Beauty,3,"₹4,999","₹14,997",5
+ORD10505,26-07-2026,DELHI,Beauty,2,"₹1,299","₹2,598",4
+ORD10188,2026/08/27,Pune,Electronics,1,₹899,₹899,NA
+ORD10384,30-07-2026,mumbai,Beauty,2,₹349,₹698,5
+ORD10194,25 Sep 2026,Mumbai,Home,3,"₹2,499","₹7,497",5
+ORD10352,01 Jul 2026,,Electronics,5,"₹2,499","₹12,495",4
+ORD10511,24-08-2026,BENGALURU,Electronics,2,₹499,₹998,4
+ORD10076,13-09-2026,Bengaluru,Grocery,2,"₹2,499","₹4,998",4
+ORD10289,19-08-2026,Delhi,Home,5,"₹1,299","₹6,495",5
+ORD10073,14 Aug 2026,Jaipur,Fashion,2,"₹4,999","₹9,998",3
+ORD10329,11 Sep 2026,Bengaluru,Electronics,2,₹499,₹998,5
+ORD10363,05-10-2026,Mumbai,Grocery,3,₹199,₹597,5
+ORD10436,2026/08/06,Jaipur,Grocery,2,₹349,₹698,1
+ORD10381,2026/07/23,Pune,Electronics,5,₹499,"₹2,495",5
+ORD10204,2026/09/26,Mumbai,Beauty,4,₹199,₹796,4
+ORD10333,10 Sep 2026,Delhi,Home,2,"₹2,499","₹4,998",5
+ORD10232,28-09-2026,Mumbai,Electronics,4,"₹4,999","₹19,996",1
+ORD10272,25 Jul 2026,Delhi,Electronics,5,₹349,"₹1,745",3
+ORD10496,20-09-2026,Pune,  Grocery ,2,₹899,"₹1,798",5
+ORD10320,2026/08/26,Mumbai,Electronics,2,₹899,"₹1,798",4
+ORD10462,2026/07/11,Pune,Grocery,4,"₹4,999","₹19,996",4
+ORD10443,2026/07/24,Bengaluru,Home,1,₹199,₹199,
+ORD10599,2026/08/17,Pune,Electronics,1,₹349,₹349,5
+ORD10258,2026/08/17,Bengaluru,Fashion,3,₹899,"₹2,697",3
+ORD10235,2026/07/17,Mumbai,Fashion,3,₹499,"₹1,497",4
+ORD10069,22 Sep 2026,Mumbai,Electronics,4,₹199,₹796,1
+ORD10014,2026/08/29,Hyderabad,Beauty,5,₹199,₹995,4
+ORD10200,19 Aug 2026,Pune,Grocery,4,"₹1,299","₹5,196",3
+ORD10372,21 Jul 2026,MUMBAI,Beauty,1,₹499,₹499,5
+ORD10445,07-09-2026,Jaipur,Grocery,4,"₹4,999","₹19,996",4
+ORD10078,18-09-2026,PUNE,Home,4,"₹1,299","₹5,196",4
+ORD10202,14 Jul 2026,Pune,  Grocery ,4,₹349,"₹1,396",5
+ORD10280,01 Oct 2026,Mumbai,Beauty,5,"₹1,299","₹6,495",null
+ORD10415,2026/10/24,Mumbai,Home,2,₹199,₹398,5
+ORD10223,2026/10/18,Hyderabad,Home,1,₹199,₹199,3
+ORD10192,07-07-2026,Pune,Electronics,2,"₹1,299","₹2,598",4
+ORD10398,11-10-2026,Hyderabad,  Grocery ,5,₹499,"₹2,495",3
+ORD10567,01-09-2026,Delhi,  Home ,2,"₹1,299","₹2,598",3
+ORD10448,01-08-2026,Bengaluru,Fashion,3,₹899,"₹2,697",4
+ORD10267,2026/08/02,BENGALURU,Grocery,1,₹199,₹199,5
+ORD10399,03-09-2026,Delhi,Beauty,4,₹199,₹796,3
+ORD10010,04-08-2026,Jaipur,Grocery,3,"₹1,299","₹3,897",4
+ORD10509,09-08-2026,Bengaluru,Home,5,₹499,"₹2,495",5
+ORD10037,13-09-2026,Bengaluru,Home,4,₹349,"₹1,396",NA
+ORD10475,26-07-2026,Bengaluru,Beauty,4,₹499,"₹1,996",null
+ORD10002,21-09-2026,Delhi,Home,5,₹349,"₹1,745",4
+ORD10025,2026/07/31,Pune,Beauty,5,"₹2,499","₹12,495",5
+ORD10052,2026/10/25,JAIPUR,Fashion,2,₹349,₹698,4
+ORD10216,12-10-2026,Delhi,Beauty,1,₹499,₹499,4
+ORD10473,17-09-2026,NA,Home,4,₹349,"₹1,396",5
+ORD10542,11 Oct 2026,Delhi,Home,3,₹349,"₹1,047",5
+ORD10166,06 Jul 2026,Hyderabad,Beauty,3,"₹1,299","₹3,897",4
+ORD10379,30 Jul 2026,Bengaluru,Beauty,2,₹499,₹998,5
+ORD10177,19 Aug 2026,Jaipur,Electronics,3,₹199,₹597,3
+ORD10247,31 Aug 2026,-,Grocery,1,₹899,₹899,3
+ORD10428,2026/07/16,Hyderabad,Electronics,4,"₹2,499","₹9,996",4
+ORD10066,12 Jul 2026,Delhi,Fashion,1,₹899,₹899,5
+ORD10013,2026/07/01,Mumbai,Grocery,2,₹199,₹398,3
+ORD10460,13-08-2026,Delhi,Grocery,3,₹499,"₹1,497",5
+ORD10499,15-08-2026,Hyderabad,Home,1,₹899,₹899,3
+ORD10486,28 Oct 2026,Bengaluru,Home,5,"₹2,499","₹12,495",5
+ORD10519,05-08-2026,Pune,Electronics,1,₹899,₹899,3
+ORD10413,2026/10/05,Hyderabad,Beauty,NA,₹199,₹995,5
+ORD10054,06 Oct 2026,Pune,Electronics,3,"₹1,299","₹3,897",NA
+ORD10522,24 Jul 2026,Jaipur,Electronics,5,₹199,₹995,
+ORD10234,16 Sep 2026,Bengaluru,Grocery,,₹349,"₹1,396",3
+ORD10114,2026/08/18,Bengaluru,Fashion,2,₹899,"₹1,798",null
+ORD10391,20-09-2026,Mumbai,Electronics,3,₹899,"₹2,697",4
+ORD10191,29-09-2026,Jaipur,Beauty,3,"₹4,999","₹14,997",3
+ORD10574,28 Sep 2026,hyderabad,Grocery,1,"₹1,299","₹1,299",3
+ORD10151,10 Oct 2026,Bengaluru,Electronics,5,"₹4,999","₹24,995",3
+ORD10179,29 Jul 2026,Bengaluru,Home,5,₹349,"₹1,745",5
+ORD10154,11 Sep 2026,Pune,Grocery,5,"₹1,299","₹6,495",3
+ORD10256,13-07-2026,delhi,Fashion,4,"₹1,299","₹5,196",3
+ORD10503,2026/09/03,MUMBAI,Beauty,2,"₹1,299","₹2,598",3
+ORD10334,24-08-2026,Mumbai,Grocery,2,₹899,"₹1,798",4
+ORD10559,08-10-2026,pune,Beauty,5,₹199,₹995,3
+ORD10175,15 Aug 2026,Hyderabad,Home,3,₹499,"₹1,497",4
+ORD10029,2026/08/30,null,Home,1,₹349,₹349,4
+ORD10126,23 Oct 2026,Mumbai,Home,4,₹899,"₹3,596",3
+ORD10374,22-08-2026,Pune,Home,5,₹199,₹995,4
+ORD10070,14 Oct 2026,Mumbai,Beauty,5,₹349,"₹1,745",5
+ORD10578,15 Sep 2026,Delhi,Home,2,"₹2,499","₹4,998",5
+ORD10549,15 Aug 2026,Bengaluru,Home,3,"₹4,999","₹14,997",4
+ORD10516,01-10-2026,Hyderabad,Home,3,₹349,"₹1,047",4
+ORD10215,21 Sep 2026,Pune,Fashion,3,₹199,₹597,5
+ORD10286,22-10-2026,Bengaluru,Electronics,5,₹899,"₹4,495",5
+ORD10331,2026/08/27,Pune,Fashion,4,₹499,"₹1,996",2
+ORD10230,08-09-2026,Delhi,Grocery,3,"₹4,999","₹14,997",null
+ORD10196,2026/10/05,Delhi,Fashion,3,₹349,"₹1,047",3
+ORD10266,2026/07/17,Bengaluru,Fashion,5,"₹2,499","₹12,495",4
+ORD10417,11-10-2026,Pune,Electronics,3,"₹2,499","₹7,497",3
+ORD10017,04-10-2026,Bengaluru,Grocery,5,₹199,₹995,4
+ORD10350,20 Sep 2026,Delhi,Beauty,3,"₹4,999","₹14,997",5
+ORD10027,23 Aug 2026,Jaipur,Fashion,3,₹899,"₹2,697",5
+ORD10596,11-07-2026,Bengaluru,Electronics,4,₹199,₹796,1
+ORD10277,2026/09/01,Bengaluru,Electronics,3,"₹4,999","₹14,997",5
+ORD10119,09 Sep 2026,Jaipur,Electronics,1,₹199,₹199,null
+ORD10228,06-08-2026,Pune,Grocery,2,"₹2,499","₹4,998",4
+ORD10169,15-10-2026,Jaipur,Home,1,"₹2,499","₹2,499",4
+ORD10147,18 Sep 2026,BENGALURU,Beauty,5,₹899,"₹4,495",5
+ORD10285,21-08-2026,Bengaluru,Electronics,4,₹199,₹796,5
+ORD10214,2026/08/03,Jaipur,Grocery,4,₹899,"₹3,596",
+ORD10393,03 Jul 2026,Bengaluru,Fashion,NA,₹199,₹597,
+ORD10588,16 Jul 2026,Delhi,Beauty,1,"₹2,499","₹2,499",5
+ORD10508,2026/07/26,Hyderabad,Beauty,1,₹899,"₹9,99,999",2
+ORD10383,07-09-2026,Mumbai,Home,1,"₹1,299","₹1,299",5
+ORD10106,18 Sep 2026,Hyderabad,Beauty,3,₹499,"₹1,497",4
+ORD10575,03 Sep 2026,Pune,Electronics,1,₹899,₹899,3
+ORD10566,28-07-2026,Mumbai,Grocery,5,₹199,₹995,3
+ORD10426,06-08-2026,Hyderabad,Grocery,4,"₹1,299","₹5,196",3
+ORD10259,2026/08/11,Mumbai,Electronics,2,₹499,₹998,null
+ORD10042,10-10-2026,Hyderabad,Electronics,2,"₹4,999","₹9,998",4
+ORD10163,20-10-2026,Delhi,Grocery,3,"₹1,299","₹3,897",4
+ORD10455,14 Sep 2026,Hyderabad,Home,2,₹199,₹398,5
+ORD10170,25 Oct 2026,Bengaluru,Electronics,2,"₹1,299","₹2,598",4
+ORD10254,2026/10/18,Delhi,Home,1,₹499,₹499,-
+ORD10358,09-10-2026,Pune,Beauty,4,"₹1,299","₹5,196",5
+ORD10090,06 Jul 2026,Delhi,Fashion,3,"₹1,299","₹3,897",4
+ORD10479,2026/10/22,Mumbai,Home,4,₹899,"₹3,596",4
+ORD10306,2026/08/07,Mumbai,Electronics,3,₹499,"₹1,497",4
+ORD10035,2026/10/04,Jaipur,Beauty,1,"₹4,999","₹4,999",1
+ORD10396,2026/09/07,Pune,Electronics,3,₹199,₹597,5
+ORD10365,2026/10/14,Bengaluru,Grocery,1,"₹4,999","₹4,999",3
+ORD10147,18 Sep 2026,BENGALURU,Beauty,5,₹899,"₹4,495",5
+ORD10269,23 Oct 2026,Hyderabad,Grocery,1,₹199,₹199,3
+ORD10449,2026/09/12,Pune,Home,4,"₹4,999","₹19,996",4
+ORD10118,17-08-2026,Mumbai,Beauty,3,₹349,"₹1,047",2
+ORD10162,29 Sep 2026,Jaipur,Home,3,₹899,"₹2,697",3
+ORD10541,13 Sep 2026,Delhi,Home,2,₹199,₹398,1
+ORD10517,08-09-2026,Jaipur,Beauty,5,"₹1,299","₹6,495",5
+ORD10590,2026/08/18,Delhi,Home,4,"₹4,999","₹19,996",3
+ORD10006,2026/10/09,Pune,Electronics,3,"₹2,499","₹7,497",NA
+ORD10305,20 Sep 2026,Delhi,Electronics,3,"₹1,299","₹3,897",4
+ORD10397,2026/10/21,Mumbai,Electronics,4,"₹4,999","₹19,996",3
+ORD10495,2026/09/18,Jaipur,Beauty,1,"₹1,299","₹1,299",4
+ORD10291,2026/10/19,Bengaluru,Grocery,2,₹499,₹998,3
+ORD10174,08-07-2026,Jaipur,Fashion,3,"₹4,999","₹14,997",5
+ORD10533,17-10-2026,Mumbai,Grocery,1,₹499,₹499,5
+ORD10099,2026/10/13,Mumbai,Electronics,5,"₹2,499","₹12,495",4
+ORD10229,2026/07/01,Hyderabad,Fashion,3,₹199,₹597,3
+ORD10264,27 Oct 2026,Bengaluru,Home,3,"₹1,299","₹3,897",5
+ORD10368,2026/10/06,Delhi,Grocery,1,₹499,₹499,NA
+ORD10537,2026/08/06,Hyderabad,Beauty,1,"₹1,299","₹1,299",4
+ORD10530,15 Sep 2026,JAIPUR,Electronics,5,₹349,"₹1,745",3
+ORD10217,12-08-2026,Pune,Fashion,1,₹199,₹199,5
+ORD10556,2026/07/09,Delhi,Beauty,3,"₹1,299","₹3,897",3
+ORD10334,24-08-2026,Mumbai,Grocery,2,₹899,"₹1,798",4
+ORD10353,30 Sep 2026,Hyderabad,Fashion,3,₹499,"₹1,497",5
+ORD10490,09-09-2026,Jaipur,Beauty,5,₹199,₹995,5
+ORD10455,14 Sep 2026,Hyderabad,Home,2,₹199,₹398,5
+ORD10098,12-09-2026,Hyderabad,Electronics,2,"₹4,999","₹9,998",5
+ORD10189,08-08-2026,Delhi,Beauty,1,"₹4,999","₹4,999",NA
+ORD10332,2026/07/21,Hyderabad,Home,4,"₹4,999","₹19,996",4
+ORD10303,2026/10/05,Bengaluru,Grocery,4,₹899,"₹3,596",4
+ORD10260,07 Aug 2026,Hyderabad,Home,4,"₹2,499","₹9,996",2
+ORD10144,2026/08/29,Bengaluru,Grocery,2,₹349,₹698,5
+ORD10589,2026/09/25,Bengaluru,Home,1,₹349,₹349,5
+ORD10459,05-10-2026,bengaluru,Fashion,2,₹349,₹698,3
+ORD10186,30 Sep 2026,Pune,Home,1,₹199,₹199,3
+ORD10283,08-09-2026,Hyderabad,Fashion,5,₹349,"₹1,745",5
+ORD10011,2026/10/13,Jaipur,Home,1,₹899,₹899,4
+ORD10510,11 Oct 2026,Jaipur,Electronics,3,₹899,"₹2,697",3
+ORD10418,2026/07/02,Pune,Home,2,"₹1,299","₹2,598",4
+ORD10181,05 Jul 2026,HYDERABAD,Home,2,"₹1,299","₹2,598",4
+ORD10467,16 Oct 2026,Jaipur,Fashion,4,"₹1,299","₹5,196",5
+ORD10127,2026/07/19,Pune,Beauty,1,₹349,₹349,
+ORD10526,30-08-2026,Pune,  Beauty ,2,₹899,"₹1,798",4
+ORD10057,14-09-2026,Jaipur,  Grocery ,3,"₹4,999","₹14,997",2
+ORD10033,28 Oct 2026,Jaipur,Grocery,2,"₹2,499","₹4,998",5
+ORD10237,20 Aug 2026,Pune,Fashion,4,₹899,"₹3,596",3
+ORD10282,08-09-2026,Hyderabad,Fashion,3,₹499,"₹9,99,999",4
+ORD10074,28-08-2026,delhi,Electronics,3,"₹1,299","₹3,897",5
+ORD10362,2026/09/22,Mumbai,Fashion,5,₹199,₹995,5
+ORD10243,14 Sep 2026,Bengaluru,Beauty,5,₹499,"₹2,495",4
+ORD10091,28 Sep 2026,Pune,Home,4,₹349,"₹1,396",4
+ORD10092,26-08-2026,Jaipur,Home,1,₹499,₹499,4
+ORD10451,2026/07/12,Jaipur,Fashion,5,"₹2,499","₹12,495",5
+ORD10337,2026/08/06,Bengaluru,Beauty,4,"₹1,299","₹5,196",3
+ORD10403,17 Sep 2026,Mumbai,Grocery,1,"₹1,299","₹1,299",2
+ORD10279,16-10-2026,Pune,Electronics,null,₹199,₹199,4
+ORD10156,2026/10/24,Delhi,Fashion,3,"₹1,299","₹3,897",5
+ORD10301,2026/07/31,Jaipur,Grocery,3,₹199,₹597,4
+ORD10504,2026/08/05,Bengaluru,Electronics,4,₹499,"₹1,996",4
+ORD10085,31 Aug 2026,Bengaluru,Electronics,4,"₹4,999","₹19,996",4
+ORD10190,23-08-2026,DELHI,Electronics,1,₹199,₹199,1
+ORD10039,27 Oct 2026,Delhi,Electronics,4,"₹4,999","₹19,996",5
+ORD10111,19-07-2026,null,Home,5,₹349,"₹1,745",4
+ORD10446,16-08-2026,Bengaluru,Electronics,1,₹349,₹349,5
+ORD10494,24 Jul 2026,Delhi,Beauty,4,"₹2,499","₹9,996",4
+ORD10252,24 Jul 2026,Hyderabad,Grocery,4,₹899,"₹3,596",null
+ORD10310,2026/10/19,Mumbai,Grocery,1,₹899,₹899,2
+ORD10004,08 Sep 2026,Delhi,Beauty,1,"₹2,499","₹2,499",4
+ORD10515,29-09-2026,Hyderabad,Electronics,5,"₹4,999","₹24,995",4
+ORD10104,2026/07/13,JAIPUR,Fashion,5,₹499,"₹2,495",5
+ORD10500,2026/08/06,Pune,Grocery,3,₹499,"₹1,497",5
+ORD10233,06 Oct 2026,Bengaluru,Grocery,2,"₹1,299","₹2,598",5
+ORD10164,2026/07/30,Bengaluru,Electronics,2,₹349,₹698,3
+ORD10105,08-07-2026,Hyderabad,Fashion,4,"₹2,499","₹9,996",2
+ORD10341,25-08-2026,Pune,Fashion,5,₹899,"₹4,495",NA
+ORD10241,2026/07/02,Pune,Grocery,1,"₹1,299","₹1,299",5
+ORD10518,2026/10/14,Delhi,Electronics,4,"₹2,499","₹9,996",5
+ORD10185,26 Aug 2026,Hyderabad,Electronics,2,"₹1,299","₹2,598",1
+ORD10572,03 Aug 2026,Bengaluru,Electronics,5,₹349,"₹1,745",4
+ORD10253,2026/07/24,Jaipur,Grocery,5,"₹2,499","₹12,495",2
+ORD10408,30 Sep 2026,Delhi,Fashion,4,"₹2,499","₹9,996",4
+ORD10262,12 Oct 2026,Bengaluru,Grocery,3,₹499,"₹1,497",2
+ORD10208,22-08-2026,Mumbai,Grocery,5,"₹1,299","₹6,495",4
+ORD10471,04-07-2026,pune,Fashion,1,₹199,₹199,-
+ORD10165,2026/09/05,Bengaluru,Grocery,2,"₹4,999","₹9,998",3
+ORD10412,29 Jul 2026,Delhi,Electronics,1,"₹4,999","₹4,999",5
+ORD10456,2026/10/18,Hyderabad,Grocery,3,₹199,₹597,2
+ORD10082,2026/10/24,Jaipur,Grocery,4,"₹1,299","₹5,196",2
+ORD10404,2026/07/26,Mumbai,Beauty,5,₹499,"₹2,495",3
+ORD10071,25-07-2026,Delhi,  Beauty ,4,₹199,₹796,4
+ORD10468,2026/07/17,Pune,Grocery,4,₹349,"₹1,396",4
+ORD10289,19-08-2026,Delhi,Home,5,"₹1,299","₹6,495",5
+ORD10087,2026/10/10,Delhi,Home,4,"₹4,999","₹19,996",4
+ORD10064,28 Oct 2026,Pune,Home,3,"₹4,999","₹14,997",5
+ORD10270,2026/07/27,Hyderabad,Home,1,₹199,₹199,4
+ORD10093,11 Jul 2026,Hyderabad,Home,4,₹499,"₹1,996",5
+ORD10554,18 Sep 2026,Mumbai,Beauty,5,₹349,"₹1,745",4
+ORD10274,19-07-2026,,Electronics,3,"₹1,299","₹3,897",-
+ORD10213,2026/09/09,Delhi,Electronics,3,₹499,"₹1,497",5
+ORD10143,06-08-2026,Jaipur,Home,1,"₹4,999","₹4,999",
+ORD10470,11 Aug 2026,Pune,Grocery,2,"₹4,999","₹9,998",5
+ORD10553,2026/07/12,Bengaluru,Beauty,4,₹199,₹796,3
+ORD10153,22-10-2026,Bengaluru,Home,1,₹499,₹499,5
+ORD10101,13-08-2026,Jaipur,Beauty,4,"₹1,299","₹5,196",5
+ORD10201,25-10-2026,Mumbai,Grocery,3,"₹4,999","₹14,997",4
+ORD10472,29-08-2026,Hyderabad,Fashion,5,₹899,"₹4,495",4
+ORD10410,15 Aug 2026,Pune,  Electronics ,4,₹499,"₹1,996",3
+ORD10318,21 Jul 2026,Delhi,Home,,₹349,"₹1,396",5
+ORD10376,01 Aug 2026,Mumbai,Grocery,4,"₹2,499","₹9,996",2
+ORD10308,2026/07/17,Hyderabad,Grocery,3,"₹4,999","₹14,997",4
+ORD10502,18-09-2026,Pune,Fashion,2,₹899,"₹1,798",5
+ORD10400,16 Sep 2026,,Beauty,4,₹899,"₹3,596",4
+ORD10005,02 Oct 2026,Mumbai,  Electronics ,2,"₹4,999","₹9,998",3
+ORD10044,2026/10/11,Pune,Grocery,4,₹499,"₹1,996",5
+ORD10113,06 Oct 2026,,Beauty,3,₹899,"₹2,697",NA
+ORD10390,14-07-2026,Bengaluru,Fashion,3,"₹1,299","₹3,897",4
+ORD10220,2026/09/02,Mumbai,Fashion,5,"₹4,999","₹24,995",5
+ORD10140,01-07-2026,Hyderabad,  Grocery ,3,"₹4,999","₹14,997",NA
+ORD10349,2026/07/08,Pune,  Beauty ,2,₹349,₹698,null
+ORD10357,2026/09/26,Jaipur,Electronics,5,₹499,"₹2,495",4
+ORD10210,20-09-2026,Hyderabad,Fashion,3,₹199,₹597,3
+ORD10133,2026/08/18,Pune,Fashion,4,₹499,"₹1,996",4
+ORD10261,22 Oct 2026,Pune,Home,1,₹899,₹899,null
+ORD10278,16 Oct 2026,Delhi,Grocery,4,₹899,"₹3,596",4
+ORD10386,06-08-2026,Bengaluru,Beauty,2,"₹1,299","₹2,598",5
+ORD10079,19-07-2026,Pune,Electronics,5,₹899,"₹4,495",1
+ORD10531,10 Jul 2026,Bengaluru,Beauty,1,"₹2,499","₹2,499",5
+ORD10411,2026/07/05,Jaipur,Grocery,5,"₹4,999","₹24,995",5
+ORD10115,2026/08/15,Hyderabad,Beauty,2,"₹4,999","₹9,998",5
+ORD10512,10 Sep 2026,Delhi,Grocery,3,₹499,"₹1,497",3
+ORD10524,17-10-2026,Jaipur,Fashion,2,₹199,₹398,5
+ORD10373,2026/07/04,Bengaluru,Grocery,5,₹199,₹995,4
+ORD10206,10-07-2026,Bengaluru,Grocery,1,₹499,₹499,4
+ORD10380,22 Oct 2026,Jaipur,Electronics,1,"₹1,299","₹1,299",null
+ORD10577,2026/09/28,Jaipur,Home,4,₹899,"₹3,596",3
+ORD10184,07 Sep 2026,Pune,  Electronics ,4,"₹1,299","₹5,196",5
+ORD10548,2026/10/13,Pune,Electronics,5,"₹2,499","₹12,495",null
+ORD10358,09-10-2026,Pune,Beauty,4,"₹1,299","₹5,196",5
+ORD10523,30-09-2026,Hyderabad,Home,4,₹899,"₹3,596",1
+ORD10552,24-08-2026,Delhi,Grocery,3,₹349,"₹1,047",1
+ORD10346,11-07-2026,Jaipur,Beauty,1,₹349,₹349,5
+ORD10339,24 Oct 2026,Mumbai,Home,3,"₹2,499","₹7,497",-
+ORD10423,08 Aug 2026,Pune,  Fashion ,2,₹899,"₹1,798",5
+ORD10242,2026/10/12,Bengaluru,Fashion,5,₹499,"₹2,495",5
+ORD10420,2026/09/08,Mumbai,Home,3,₹349,"₹1,047",5
+ORD10149,16-07-2026,Pune,Electronics,3,₹899,"₹2,697",4
+ORD10009,06 Aug 2026,Jaipur,Home,1,"₹1,299","₹1,299",5
+ORD10293,09 Jul 2026,Mumbai,  Fashion ,4,₹199,₹796,null
+ORD10328,28-09-2026,bengaluru,Fashion,2,"₹2,499","₹4,998",5
+ORD10045,12 Sep 2026,Bengaluru,Beauty,5,₹899,"₹4,495",4
+ORD10576,2026/07/26,Pune,Home,4,"₹2,499","₹9,996",1
+ORD10095,03 Sep 2026,Hyderabad,Beauty,2,"₹2,499","₹4,998",4
+ORD10583,2026/07/23,Bengaluru,Fashion,5,₹899,"₹4,495",4
+ORD10022,10-08-2026,Hyderabad,Home,4,"₹2,499","₹9,996",5
+ORD10036,23 Sep 2026,Jaipur,Home,1,"₹2,499","₹2,499",5
+ORD10048,2026/08/23,Mumbai,Grocery,4,"₹2,499","₹9,996",4
+ORD10298,2026/09/03,Jaipur,Fashion,3,₹899,"₹2,697",5
+ORD10464,2026/08/07,Pune,  Fashion ,3,"₹1,299","₹3,897",5
+ORD10290,24 Sep 2026,Delhi,Home,2,₹199,₹398,4
+ORD10415,2026/10/24,Mumbai,Home,2,₹199,₹398,5
+ORD10313,2026/08/09,Delhi,Fashion,1,₹899,₹899,5
+ORD10421,10 Aug 2026,Pune,Fashion,5,₹349,"₹1,745",-
+ORD10145,13 Oct 2026,Pune,Grocery,1,"₹4,999","₹4,999",2
+ORD10122,23-08-2026,Jaipur,Grocery,4,₹349,"₹1,396",3
+ORD10547,15 Oct 2026,Pune,Grocery,5,"₹4,999","₹24,995",4
+ORD10513,10 Jul 2026,Jaipur,Fashion,4,"₹1,299","₹5,196",3
+ORD10361,18-10-2026,HYDERABAD,Grocery,4,"₹4,999","₹19,996",2
+ORD10336,15 Aug 2026,bengaluru,Beauty,3,"₹2,499","₹7,497",4
+ORD10135,12 Jul 2026,Mumbai,Beauty,5,₹899,"₹4,495",5
+ORD10532,2026/09/27,Pune,Home,2,"₹4,999","₹9,998",5
+ORD10315,2026/08/17,Bengaluru,Fashion,2,₹199,₹398,4
+ORD10197,04 Jul 2026,Hyderabad,  Home ,4,"₹4,999","₹19,996",
+ORD10427,14 Sep 2026,Mumbai,Fashion,3,₹899,"₹2,697",4
+ORD10257,22 Jul 2026,Pune,Home,1,"₹4,999","₹4,999",5
+ORD10139,26-07-2026,Hyderabad,Home,-,"₹1,299","₹3,897",4
+ORD10367,01 Sep 2026,Hyderabad,Electronics,5,"₹1,299","₹6,495",5
+ORD10597,02 Oct 2026,Bengaluru,Beauty,4,₹199,₹796,5
+ORD10563,14 Aug 2026,Bengaluru,Home,4,₹349,"₹1,396",5
+ORD10107,2026/08/16,Delhi,Home,2,₹199,₹398,5
+ORD10008,07-07-2026,Bengaluru,Home,3,"₹4,999","₹14,997",NA
+ORD10097,30-08-2026,Delhi,  Electronics ,1,"₹1,299","₹1,299",
+ORD10023,2026/08/03,Delhi,Beauty,4,"₹2,499","₹9,996",5
+ORD10348,2026/09/27,Delhi,  Home ,3,"₹4,999","₹14,997",null
+ORD10509,09-08-2026,Bengaluru,Home,5,₹499,"₹2,495",5
+ORD10593,21-10-2026,Delhi,Electronics,4,₹499,"₹1,996",4
+ORD10021,2026/08/06,Pune,Home,5,"₹1,299","₹6,495",NA
+ORD10482,20-07-2026,Delhi,Beauty,4,"₹4,999","₹19,996",4
+ORD10405,12 Sep 2026,Pune,Electronics,5,₹499,"₹2,495",5
+ORD10478,2026/09/14,Pune,Grocery,3,₹499,"₹1,497",5
+ORD10491,2026/08/15,Jaipur,Fashion,4,₹899,"₹3,596",4
+ORD10046,14 Jul 2026,pune,Beauty,4,₹499,"₹1,996",5
+ORD10364,27-09-2026,Hyderabad,Grocery,5,₹199,₹995,-
+ORD10296,20-07-2026,Mumbai,Grocery,3,₹899,"₹2,697",1
+ORD10049,05 Jul 2026,Hyderabad,Beauty,4,₹899,"₹3,596",5
+ORD10487,17 Sep 2026,Bengaluru,Beauty,2,₹499,₹998,2
+ORD10224,28 Oct 2026,Hyderabad,Grocery,5,"₹4,999","₹24,995",4
+ORD10219,01 Sep 2026,Hyderabad,Home,4,"₹2,499","₹9,996",4
+ORD10510,11 Oct 2026,Jaipur,Electronics,3,₹899,"₹2,697",3
+ORD10232,28-09-2026,Mumbai,Electronics,4,"₹4,999","₹19,996",1
+ORD10201,25-10-2026,Mumbai,Grocery,3,"₹4,999","₹14,997",4
+ORD10473,17-09-2026,NA,Home,4,₹349,"₹1,396",5
+ORD10063,2026/07/30,Mumbai,Grocery,5,₹349,"₹1,745",2
+ORD10245,04-10-2026,Delhi,  Beauty ,5,₹499,"₹2,495",3
+ORD10442,29-08-2026,Jaipur,Beauty,1,"₹2,499","₹2,499",4
+ORD10544,2026/07/03,Pune,Beauty,3,₹499,"₹1,497",4
+ORD10000,22-10-2026,Pune,Fashion,4,"₹4,999","₹19,996",4
+ORD10187,04 Sep 2026,jaipur,Home,1,"₹4,999","₹4,999",3
+ORD10406,29-07-2026,Hyderabad,  Fashion ,2,₹349,₹698,1
+ORD10148,02-09-2026,Hyderabad,Home,5,"₹2,499","₹12,495",3
+ORD10026,27-10-2026,Pune,Home,1,₹349,₹349,5
+ORD10461,09-08-2026,Jaipur,Grocery,4,₹349,"₹1,396",2
+ORD10059,31-08-2026,Jaipur,Electronics,1,"₹4,999","₹4,999",5
+ORD10326,10-09-2026,Bengaluru,Grocery,2,₹899,"₹1,798",3
+ORD10424,2026/07/19,Hyderabad,  Home ,3,₹199,₹597,5
+ORD10477,06 Sep 2026,hyderabad,Electronics,2,"₹2,499","₹4,998",2
+ORD10043,20-07-2026,delhi,Electronics,2,₹499,₹998,4
+ORD10528,10-10-2026,Jaipur,Home,3,₹199,₹597,5
+ORD10483,2026/07/31,Mumbai,Fashion,3,"₹2,499","₹7,497",2
+ORD10218,2026/10/17,mumbai,Electronics,3,₹199,₹597,4
+ORD10496,20-09-2026,Pune,  Grocery ,2,₹899,"₹1,798",5
+ORD10573,01 Aug 2026,Jaipur,Electronics,1,₹349,₹349,NA
+ORD10485,2026/08/24,Jaipur,  Home ,3,"₹1,299","₹3,897",4
+ORD10125,20-09-2026,delhi,Grocery,1,₹199,₹199,1
+ORD10562,10-08-2026,Bengaluru,Beauty,1,"₹2,499","₹2,499",3
+ORD10061,2026/08/29,Bengaluru,Fashion,3,₹499,"₹1,497",5
+ORD10081,02-08-2026,Delhi,Home,2,₹899,"₹1,798",4
+ORD10324,06 Oct 2026,Bengaluru,Fashion,4,"₹2,499","₹9,996",1
+ORD10385,05 Jul 2026,hyderabad,Home,5,"₹2,499","₹12,495",3
+ORD10451,2026/07/12,Jaipur,Fashion,5,"₹2,499","₹12,495",5
+ORD10056,07-10-2026,Bengaluru,Fashion,5,"₹1,299","₹6,495",4
+ORD10019,26 Aug 2026,Jaipur,Electronics,2,₹199,₹398,3
+ORD10595,10 Oct 2026,Mumbai,Beauty,3,"₹4,999","₹14,997",null
+ORD10086,21-10-2026,Bengaluru,Grocery,2,₹499,₹998,3
+ORD10316,26-09-2026,Bengaluru,Home,5,"₹1,299","₹6,495",4
+ORD10034,2026/10/05,Jaipur,Home,1,₹499,₹499,5
+ORD10138,2026/10/23,Bengaluru,Beauty,1,"₹2,499","₹2,499",5
+ORD10498,01-09-2026,Hyderabad,Fashion,1,₹349,₹349,5
+ORD10538,29 Sep 2026,Mumbai,Home,4,"₹1,299","₹5,196",3
+ORD10555,2026/09/26,pune,Home,1,"₹4,999","₹4,999",3
+ORD10096,2026/09/26,Pune,Home,1,"₹4,999","₹4,999",4
+ORD10083,14-10-2026,Delhi,Electronics,4,₹899,"₹3,596",5
+ORD10446,16-08-2026,Bengaluru,Electronics,1,₹349,₹349,5
+ORD10474,18-09-2026,Hyderabad,Grocery,1,₹899,₹899,5
+ORD10366,2026/10/15,Pune,Electronics,2,₹499,₹998,null
+ORD10580,06 Sep 2026,Mumbai,Electronics,2,"₹4,999","₹9,998",4
+ORD10401,2026/10/06,Bengaluru,Electronics,5,"₹4,999","₹24,995",3
+ORD10392,11-07-2026,MUMBAI,Home,5,₹899,"₹4,495",4
+ORD10581,16 Jul 2026,Mumbai,Home,1,₹199,₹199,5
+ORD10271,23-08-2026,Pune,Electronics,3,"₹4,999","₹14,997",2
+ORD10506,24 Sep 2026,Pune,Beauty,4,₹199,₹796,1
+ORD10268,11-07-2026,Mumbai,Beauty,4,"₹2,499","₹9,996",4
+ORD10434,22-08-2026,Mumbai,Electronics,3,"₹4,999","₹14,997",3
+ORD10561,19 Sep 2026,Delhi,Grocery,5,₹899,"₹4,495",3
+ORD10207,2026/09/01,Hyderabad,Home,5,₹899,"₹4,495",4
+ORD10319,2026/07/07,Delhi,Home,3,"₹2,499","₹7,497",4
+ORD10132,07 Jul 2026,Bengaluru,Beauty,2,"₹2,499","₹4,998",3
+ORD10050,17-07-2026,Delhi,Beauty,3,"₹2,499","₹7,497",4
+ORD10238,2026/10/10,DELHI,Home,1,"₹1,299","₹1,299",4
+ORD10564,25-09-2026,Bengaluru,Grocery,5,"₹4,999","₹24,995",5
+ORD10450,04 Oct 2026,Hyderabad,Grocery,2,"₹2,499","₹4,998",3
+ORD10031,05 Sep 2026,Pune,Home,4,₹199,₹796,2
+ORD10121,11-09-2026,pune,Beauty,2,₹899,"₹1,798",5
+ORD10211,11 Aug 2026,Mumbai,Home,1,₹899,₹899,-
+ORD10351,2026/08/19,Jaipur,Electronics,1,"₹4,999","₹4,999",5
+ORD10454,07-07-2026,DELHI,Home,3,₹899,"₹2,697",3
+ORD10302,03 Oct 2026,Hyderabad,Home,4,₹349,"₹1,396",2
+ORD10088,23 Sep 2026,Mumbai,Fashion,1,₹349,₹349,5
+ORD10325,2026/10/09,Pune,Grocery,2,"₹4,999","₹9,998",2
+ORD10323,18 Oct 2026,MUMBAI,Home,3,₹349,"₹1,047",3
+ORD10255,2026/08/13,Delhi,Home,5,₹499,"₹2,495",4
+ORD10570,06 Oct 2026,Hyderabad,Electronics,NA,₹899,"₹4,495",2
+ORD10545,22 Aug 2026,Mumbai,Beauty,1,₹199,₹199,5
+ORD10550,07-08-2026,Jaipur,Fashion,5,₹349,"₹1,745",5
+ORD10359,14-07-2026,Pune,Grocery,1,"₹4,999","₹4,999",4
+ORD10051,31-08-2026,Hyderabad,Electronics,1,₹349,₹349,5
+ORD10102,2026/09/16,Pune,Home,2,₹199,₹398,
+ORD10195,14-08-2026,Pune,Fashion,3,₹349,"₹1,047",
+ORD10124,04 Sep 2026,Jaipur,  Beauty ,1,₹499,₹499,5
+ORD10404,2026/07/26,Mumbai,Beauty,5,₹499,"₹2,495",3
+ORD10287,14 Oct 2026,Hyderabad,Fashion,1,₹899,₹899,4
+ORD10047,06 Jul 2026,jaipur,Grocery,2,₹199,₹398,5
+ORD10587,2026/09/16,Mumbai,Electronics,2,₹499,₹998,-
+ORD10548,2026/10/13,Pune,Electronics,5,"₹2,499","₹12,495",null
+ORD10433,12-10-2026,Bengaluru,Fashion,3,₹199,₹597,1
+ORD10263,07-09-2026,Bengaluru,Electronics,3,"₹4,999","₹14,997",3
+ORD10360,2026/10/19,Jaipur,Home,3,"₹4,999","₹14,997",5
+ORD10075,01-07-2026,Hyderabad,Grocery,4,"₹1,299","₹5,196",5
+ORD10466,25 Aug 2026,pune,Beauty,2,₹499,₹998,4
+ORD10299,23 Oct 2026,Hyderabad,Grocery,1,₹899,₹899,null
+ORD10534,2026/09/26,Jaipur,Electronics,4,₹499,"₹1,996",-
+ORD10584,07-07-2026,Hyderabad,Fashion,3,₹499,"₹1,497",5
+ORD10493,17-07-2026,Delhi,Electronics,3,"₹4,999","₹14,997",5
+ORD10527,16-07-2026,Delhi,Fashion,2,₹349,₹698,3
+ORD10168,2026/08/15,Pune,  Electronics ,4,₹349,"₹1,396",4
